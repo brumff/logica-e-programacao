@@ -14,6 +14,7 @@ function calcularMedioDeDoisNumeros(valor1, valor2){
     return resultadoMediaDeDoisValores;
 }
 
+// exportar a função para ser utilizada em outro lugar
 module.exports = {
         somarDoisNumeros
     }
